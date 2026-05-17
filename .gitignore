@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+ 
+# Streamlit
+.streamlit/secrets.toml
+ 
+# IDE
+.vscode/
+.idea/
+*.swp
+ 
+# macOS
+.DS_Store
+ 
+# Windows
+Thumbs.db
+ 
+# Secrets
+.env
+.env.local
+*.key
+ 

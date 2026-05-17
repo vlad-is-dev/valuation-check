@@ -1,0 +1,52 @@
+company_name,country,subdomain,stage,amount_usd_millions,announcement_date,lead_investor
+Mistral AI,France,Foundation Models,Seed,113,2023-06-13,Lightspeed
+Mistral AI,France,Foundation Models,Series A,415,2023-12-11,Andreessen Horowitz
+Mistral AI,France,Foundation Models,Series B,640,2024-06-11,General Catalyst
+DeepL,Germany,AI Translation,Series B,100,2023-01-10,IVP
+DeepL,Germany,AI Translation,Series C,300,2024-05-22,Index Ventures
+Aleph Alpha,Germany,Foundation Models,Series B,500,2023-11-06,Bosch / Schwarz Group
+Helsing,Germany,Defense AI,Series B,223,2023-09-06,General Catalyst
+Helsing,Germany,Defense AI,Series C,487,2024-07-09,General Catalyst
+Black Forest Labs,Germany,Generative AI,Seed,31,2024-08-01,Andreessen Horowitz
+Parloa,Germany,Conversational AI,Series B,66,2024-02-20,Altimeter Capital
+Recogni,Germany,AI Infrastructure,Series C,48,2022-12-12,Celesta Capital
+Celonis,Germany,Process Automation,Series D,1000,2021-08-05,Durable Capital
+Personio,Germany,HR AI,Series E,200,2022-06-21,Greenoaks Capital
+n8n,Germany,AI Automation,Series A,12,2021-08-04,Sequoia Capital
+n8n,Germany,AI Automation,Series B,60,2025-02-12,Highland Europe
+Langdock,Germany,AI Agents,Seed,3,2023-11-15,Y Combinator
+Synthesia,UK,Synthetic Media,Series B,50,2021-12-08,Kleiner Perkins
+Synthesia,UK,Synthetic Media,Series C,90,2023-06-14,Accel
+Synthesia,UK,Synthetic Media,Series D,180,2025-01-23,NEA
+ElevenLabs,UK,Voice AI,Series A,19,2023-06-21,Andreessen Horowitz
+ElevenLabs,UK,Voice AI,Series B,80,2024-01-22,Andreessen Horowitz
+ElevenLabs,UK,Voice AI,Series C,180,2025-01-30,Andreessen Horowitz
+Wayve,UK,Autonomous Vehicles,Series B,200,2022-01-18,Eclipse Ventures
+Wayve,UK,Autonomous Vehicles,Series C,1050,2024-05-07,SoftBank
+Stability AI,UK,Generative AI,Series A,101,2022-10-17,Coatue
+Quantexa,UK,AI Analytics,Series E,129,2023-04-06,GIC
+BenevolentAI,UK,Drug Discovery,Series D,292,2022-04-28,Temasek
+Graphcore,UK,AI Infrastructure,Series E,222,2020-12-29,Ontario Teachers
+Builder.ai,UK,AI Agents,Series D,250,2023-05-17,QIA
+Tessian,UK,Cybersecurity AI,Series C,65,2021-05-19,March Capital
+Faculty,UK,AI Analytics,Series B,42,2023-09-12,Apax Partners
+PolyAI,UK,Conversational AI,Series C,50,2024-04-09,Hedosophia
+Tractable,UK,Computer Vision,Series E,65,2022-06-15,SoftBank
+Speechmatics,UK,Voice AI,Series B,62,2022-11-08,Susquehanna
+Poolside,France,Code Generation,Series B,400,2024-10-02,Bain Capital Ventures
+Hugging Face,France,AI Infrastructure,Series D,235,2023-08-24,Salesforce Ventures
+H Company,France,AI Agents,Seed,220,2024-05-21,Accel
+Photoroom,France,Computer Vision,Series B,43,2024-02-20,Balderton Capital
+Owkin,France,Healthcare AI,Series B,250,2021-11-18,Sanofi
+Pasqal,France,Quantum AI,Series B,108,2023-01-24,Temasek
+ContentSquare,France,AI Analytics,Series F,600,2022-07-12,SoftBank
+Pigment,France,AI Analytics,Series C,145,2023-07-11,IVP
+Dust,France,AI Agents,Series A,16,2024-06-26,Sequoia Capital
+Iliad AI,France,AI Infrastructure,Series A,200,2024-09-17,Iliad Group
+Sana Labs,Sweden,Education AI,Series B,34,2023-01-12,Menlo Ventures
+Lovable,Sweden,AI Agents,Series A,80,2025-03-10,Accel
+Cradle,Netherlands,Bio AI,Series A,24,2024-07-09,IVP
+Lakera,Switzerland,AI Safety,Series A,20,2024-06-13,Atomico
+Devo,Spain,Cybersecurity AI,Series F,250,2022-10-19,Eurazeo
+Multiverse Computing,Spain,Quantum AI,Series A,25,2023-03-08,Hitachi Ventures
+Robovision,Belgium,Computer Vision,Series A,42,2022-02-02,Astanor Ventures
